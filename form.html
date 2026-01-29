@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <table >
+        <tr>
+
+        <td><label for="">Name:-</label></td>
+        <!--<input type="text" name="name" id="name" minlength="2" maxlength="10" required> <br> <br> -->
+        <td> <input type="text" name="name" id="name" pattern="[A-Za-z]{2,10}" required><br><br></td>
+
+        </tr>
+        <tr>
+
+          <td> <label for="">Age:-</label></td>
+          <td><input type="number" name="no" id="no" min="18" max="60" required><br><br></td>
+
+        </tr>
+        <tr>
+           <td><label for="">Email:-</label></td>
+           <td><input type="email" name="email" id="email" required><br><br></td>
+        </tr>
+        <tr>
+          <td><label for="">Password:-</label></td>
+          <td><input type="password" name="pwd" id="pwd" required><br><br></td>
+        </tr>
+        <tr>
+          <td> <label for="">Range:-</label></td>
+          <td><input type="range" name="rg" id="rg"><br><br></td>
+        </tr>
+        <tr>
+          <td><label for="">Color:-</label></td>
+          <td><input type="color" name="clr" id="clr"><br><br></td>
+        </tr>
+        <tr>    
+            <td><label for="">Telephone:-</label></td>
+            <td><input type="tel" name="tel" id="tel" pattern="[0-9]{10-12}"><br><br></td>
+          </tr>
+          <tr>
+            <td><label for="">Gender:-</label></td>
+            <td><input type="radio" name="g1" value="male">Male
+            <input type="radio" name="g1" value="male">Female</td>
+          </tr>
+          <br><br>
+          <tr>
+            <td> <label for="">Qualification:-</label></td>
+            <td><input type="checkboc" name="q1"id="" value="10">10th
+            <input type="checkbox" name="q1"id=""value="12">12th>
+            <input type="checkbox" name="q1"id=""value="bca">BCA
+            <input type="checkbox" name="q1"id=""value="mca">MCA</td>
+          <br><br>
+          </tr>
+           <tr></tr>
+             <td><label for="">Country:-</label></td>
+             <td> <select name="Country"id="">
+                <option value="">India</option>
+                <option value="">USA</option>
+               <option value="">UK</option></td>
+          </select>
+          <br><br>
+          </tr>
+           <tr>
+             <td><label for="">Address:-</label></td>
+            <td> <textarea name="address"id=""rows="10"cols="40"></textarea></td>
+          <br><br>
+          </tr>
+          <tr>          
+           <td> <input type="Button" value="Button">
+            <input type="Submit" value="save">
+            <input type="reset" value="clear"></td>
+          </tr>
+    </table>
+    </form>
+</body>
+</html>
